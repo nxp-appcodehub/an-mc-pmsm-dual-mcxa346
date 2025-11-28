@@ -78,7 +78,7 @@ Power the FRDM-MC-LVPMSM board with 24V adaptor.
 Use a USB cable to connect to the FRDM board via **J15** connector. Download the code using debug button in tool bar after compiler. Select **CMSIS-DAP** or **J-Link** in **Debug As** according firmware in your on-board debugger. 
 
 ### 3.4 Run the demo
-Press **SW3** on **FRDM-MCXA346** to control the **motor M1** to run or stop, **SW3** for **motor M2**. Or use FreeMASTER project **"pmsm_float.pmpx"** in the package path **"an-mc-pmsm-dual-mcxa346\motor_control\freemaster"** to control the motor, change rotor speed and obverse the speed or other value.  **"pmsm_float_release.pmpx"** is used for the **Release** configuration. **"pmsm_float_release_sramx.pmpx"** is used for the **Release_sramx** configuration.
+Press **SW3** on **FRDM-MCXA346** to control the **motor M1** to run or stop, **SW2** for **motor M2**. Or use FreeMASTER project **"pmsm_float.pmpx"** in the package path **"an-mc-pmsm-dual-mcxa346\motor_control\freemaster"** to control the motor, change rotor speed and obverse the speed or other value.  **"pmsm_float_release.pmpx"** is used for the **Release** configuration. **"pmsm_float_release_sramx.pmpx"** is used for the **Release_sramx** configuration.
 
 ## 4. Results<a name="step4"></a>
 Here are CPU loading performance of the demo(not enable MAU):  
